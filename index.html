@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yashwanth Reddy | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Pagidipale Yashwanth Reddy — B.Tech CSE Student, Full-Stack & Android Developer. Explore projects, skills, and achievements." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">&lt;YR /&gt;</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow hero-glow--1"></div>
+        <div class="hero-glow hero-glow--2"></div>
+        <div class="hero-layout">
+            <div class="hero-avatar-wrapper">
+                <div class="hero-avatar">
+                    <img src="yash pic.jpg" alt="Yashwanth Reddy" />
+                </div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="hero-badge-dot"></span>
+                    Open to Opportunities
+                </div>
+                <h1 class="hero-name">
+                    Hi, I'm <span class="gradient-text">Yashwanth Reddy</span>
+                </h1>
+                <p class="hero-headline">
+                    <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+                </p>
+                <p class="hero-sub">
+                    B.Tech CSE Student passionate about building impactful applications —
+                    from full-stack web platforms to Android mobile experiences.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" id="btn-projects">
+                        <i class="fas fa-rocket"></i> View Projects
+                    </a>
+                    <a href="https://drive.google.com/file/d/1aGPebOOXK63Upa7g05Oe-90o1vbj9hgu/view?usp=sharing"
+                        target="_blank" class="btn btn-outline" id="btn-resume">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <a href="#contact" class="btn btn-ghost" id="btn-contact">
+                        <i class="fas fa-envelope"></i> Contact Me
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://linkedin.com/in/yash1154" target="_blank" rel="noopener" aria-label="LinkedIn"
+                        class="social-link" id="social-linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/yashreddy1154" target="_blank" rel="noopener" aria-label="GitHub"
+                        class="social-link" id="social-github">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:yashwanthreddy1154@gmail.com" aria-label="Email" class="social-link"
+                        id="social-email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-code"></i> My Arsenal</span>
+                <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+                <p class="section-subtitle">Technologies and tools I work with to bring ideas to life.</p>
+            </div>
+            <div class="skills-grid">
+                <!-- Languages -->
+                <div class="skill-category" data-aos="fade-up">
+                    <div class="skill-category-header">
+                        <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="90">
+                            <i class="fab fa-python"></i> Python
+                            <span class="skill-bar"><span class="skill-fill" data-width="90"></span></span>
+                        </span>
+                        <span class="skill-tag" data-level="80">
+                            <i class="fas fa-mobile-alt"></i> Kotlin
+                            <span class="skill-bar"><span class="skill-fill" data-width="80"></span></span>
+                        </span>
+                        <span class="skill-tag" data-level="75">
+                            <i class="fas fa-code"></i> C++
+                            <span class="skill-bar"><span class="skill-fill" data-width="75"></span></span>
+                        </span>
+                        <span class="skill-tag" data-level="85">
+                            <i class="fab fa-java"></i> Java
+                            <span class="skill-bar"><span class="skill-fill" data-width="85"></span></span>
+                        </span>
+                    </div>
+                </div>
+                <!-- Frameworks -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-category-header">
+                        <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>Frameworks & Libraries</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="90">
+                            <i class="fab fa-html5"></i> HTML
+                            <span class="skill-bar"><span class="skill-fill" data-width="90"></span></span>
+                        </span>
+                        <span class="skill-tag" data-level="85">
+                            <i class="fab fa-css3-alt"></i> CSS
+                            <span class="skill-bar"><span class="skill-fill" data-width="85"></span></span>
+                        </span>
+                        <span class="skill-tag" data-level="80">
+                            <i class="fas fa-chart-bar"></i> Pandas
+                            <span class="skill-bar"><span class="skill-fill" data-width="80"></span></span>
+                        </span>
+                        <span class="skill-tag" data-level="78">
+                            <i class="fas fa-square-root-alt"></i> NumPy
+                            <span class="skill-bar"><span class="skill-fill" data-width="78"></span></span>
+                        </span>
+                        <span class="skill-tag" data-level="82">
+                            <i class="fas fa-server"></i> Django
+                            <span class="skill-bar"><span class="skill-fill" data-width="82"></span></span>
+                        </span>
+                    </div>
+                </div>
+                <!-- Tools -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-category-header">
+                        <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="85">
+                            <i class="fas fa-database"></i> MySQL
+                            <span class="skill-bar"><span class="skill-fill" data-width="85"></span></span>
+                        </span>
+                        <span class="skill-tag" data-level="80">
+                            <i class="fab fa-android"></i> Android Studio
+                            <span class="skill-bar"><span class="skill-fill" data-width="80"></span></span>
+                        </span>
+                        <span class="skill-tag" data-level="78">
+                            <i class="fas fa-fire"></i> Firebase
+                            <span class="skill-bar"><span class="skill-fill" data-width="78"></span></span>
+                        </span>
+                    </div>
+                </div>
+                <!-- Soft Skills -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-category-header">
+                        <div class="skill-icon"><i class="fas fa-users"></i></div>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-tags soft-skills">
+                        <span class="skill-tag-soft"><i class="fas fa-lightbulb"></i> Problem-Solving</span>
+                        <span class="skill-tag-soft"><i class="fas fa-handshake"></i> Team Player</span>
+                        <span class="skill-tag-soft"><i class="fas fa-sync-alt"></i> Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-briefcase"></i> Career</span>
+                <h2 class="section-title"> <span class="gradient-text">Training</span></h2>
+                <p class="section-subtitle">Hands-on learning and professional development.</p>
+            </div>
+            <div class="experience-card" data-aos="fade-up">
+                <div class="exp-timeline-dot"></div>
+                <div class="exp-header">
+                    <div class="exp-role-info">
+                        <h3 class="exp-role">Android Development Trainee</h3>
+                        <span class="exp-company">Angaar Batch</span>
+                    </div>
+                    <span class="exp-date"><i class="far fa-calendar-alt"></i> June 2025 - July 2025</span>
+                </div>
+                <div class="exp-body">
+                    <p>Completed intensive training in <strong>Android App Development (Java/XML)</strong>. Built the
+                        group project <strong>'CareBridge+'</strong> — a healthcare application connecting doctors and
+                        patients with smart pill reminders and real-time vitals tracking.</p>
+                    <div class="exp-tech-tags">
+                        <span>Android Studio</span>
+                        <span>Java</span>
+                        <span>XML</span>
+                        <span>Firebase</span>
+                        <span>UI Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-folder-open"></i> Portfolio</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">A showcase of what I've built.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: Streamify -->
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-card-glow"></div>
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Streamify</span>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-number">01</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-info-top">
+                            <span class="project-label">Full-Stack Web App</span>
+                            <h3 class="project-title">Streamify</h3>
+                            <p class="project-desc">A full-stack video streaming platform enabling video uploads,
+                                streaming, likes, comments, and premium subscriptions. Built with secure authentication
+                                workflows.</p>
+                        </div>
+                        <div class="project-info-bottom">
+                            <div class="project-tech">
+                                <span>Django</span>
+                                <span>MySQL</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yashreddy1154/WeTube" target="_blank" rel="noopener"
+                                    class="project-link" id="project-streamify-github">
+                                    <i class="fab fa-github"></i> View on GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2: CareBridge+ -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="project-card-glow"></div>
+                    <div class="project-image">
+                        <div class="project-image-placeholder carebridge">
+                            <i class="fas fa-heartbeat"></i>
+                            <span>CareBridge+</span>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-number">02</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-info-top">
+                            <span class="project-label">Android Application</span>
+                            <h3 class="project-title">CareBridge+</h3>
+                            <p class="project-desc">A healthcare app acting as a bridge between doctors and patients,
+                                featuring an automated smart pill reminder and real-time vitals tracking.</p>
+                        </div>
+                        <div class="project-info-bottom">
+                            <div class="project-tech">
+                                <span>Android (Java)</span>
+                                <span>Firebase</span>
+                                <span>XML</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Suhani-Singh95/CareBridge-" target="_blank" rel="noopener"
+                                    class="project-link" id="project-carebridge-github">
+                                    <i class="fab fa-github"></i> View on GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CERTIFICATES ==================== -->
+    <section class="section certificates" id="certificates">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-award"></i> Recognition</span>
+                <h2 class="section-title">Certificates & <span class="gradient-text">Achievements</span></h2>
+                <p class="section-subtitle">Credentials and milestones along the way.</p>
+            </div>
+            <div class="certs-wrapper">
+                <!-- Certificate Gallery -->
+                <div class="certs-gallery">
+                    <div class="cert-card" data-aos="fade-up">
+                        <div class="cert-image-box">
+                            <img src="android dev certifcate.jpg" alt="Android Development Certificate"
+                                class="cert-img" />
+                        </div>
+                        <div class="cert-info">
+                            <h4>Android Development with Java</h4>
+                            <p>Angaar Batch</p>
+                        </div>
+                    </div>
+                    <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="cert-image-box">
+                            <img src="bits and bits certificate.jpg" alt="Networking Certificate" class="cert-img" />
+                        </div>
+                        <div class="cert-info">
+                            <h4>The Bits and Bytes of Computer Networking</h4>
+                            <p>Google / Coursera</p>
+                        </div>
+                    </div>
+                    <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="cert-image-box">
+                            <img src="Ibm OS and harware certificate.jpg" alt="IBM OS and Hardware Certificate"
+                                class="cert-img" />
+                        </div>
+                        <div class="cert-info">
+                            <h4>IBM OS and Hardware</h4>
+                            <p>IBM</p>
+                        </div>
+                    </div>
+                    <div class="cert-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="cert-image-box">
+                            <img src="digital system certificate.jpg" alt="Digital Systems Certificate"
+                                class="cert-img" />
+                        </div>
+                        <div class="cert-info">
+                            <h4>Digital Systems</h4>
+                            <p>Certification</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Achievements -->
+                <div class="achievements" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="achievements-title"><i class="fas fa-trophy"></i> Achievements</h3>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fab fa-hackerrank"></i>
+                        </div>
+                        <div class="achievement-text">
+                            <h4>HackerRank — 4 Star in Python</h4>
+                            <p>Demonstrated strong proficiency in Python programming challenges.</p>
+                        </div>
+                        <div class="achievement-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fab fa-hackerrank"></i>
+                        </div>
+                        <div class="achievement-text">
+                            <h4>HackerRank — 4 Star in Problem Solving</h4>
+                            <p>Strong algorithmic and data structure problem-solving abilities.</p>
+                        </div>
+                        <div class="achievement-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-graduation-cap"></i> Academics</span>
+                <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+                <p class="section-subtitle">My academic journey so far.</p>
+            </div>
+            <div class="education-timeline">
+                <div class="edu-card" data-aos="fade-up">
+                    <div class="edu-dot"></div>
+                    <div class="edu-content">
+                        <span class="edu-year">Aug 2023 — June 2027</span>
+                        <h3 class="edu-degree">B.Tech in Computer Science and Engineering</h3>
+                        <p class="edu-institution"><i class="fas fa-university"></i> Lovely Professional University</p>
+                        <span class="edu-score"><i class="fas fa-chart-line"></i> CGPA: 8.12</span>
+                    </div>
+                </div>
+                <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="edu-dot"></div>
+                    <div class="edu-content">
+                        <span class="edu-year">July 2019 — March 2021</span>
+                        <h3 class="edu-degree">Intermediate</h3>
+                        <p class="edu-institution"><i class="fas fa-school"></i> Narayana Junior College</p>
+                        <span class="edu-score"><i class="fas fa-chart-line"></i> Percentage: 93%</span>
+                    </div>
+                </div>
+                <div class="edu-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="edu-dot"></div>
+                    <div class="edu-content">
+                        <span class="edu-year">June 2018 — March 2019</span>
+                        <h3 class="edu-degree">SSC (10th Grade)</h3>
+                        <p class="edu-institution"><i class="fas fa-school"></i> S R Digi School</p>
+                        <span class="edu-score"><i class="fas fa-chart-line"></i> CGPA: 9.7</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT / FOOTER ==================== -->
+    <footer class="footer" id="contact">
+        <div class="footer-glow"></div>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-cta">
+                    <div class="footer-avatar">
+                        <img src="yash pic.jpg" alt="Yashwanth Reddy" />
+                    </div>
+                    <h2>Let's Work <span class="gradient-text">Together</span></h2>
+                    <p>I'm always open to new opportunities, collaborations, and interesting conversations. Feel free to
+                        reach out!</p>
+                </div>
+                <div class="footer-contact-grid">
+                    <a href="mailto:yashwanthreddy1154@gmail.com" class="footer-contact-card" id="footer-email">
+                        <i class="fas fa-envelope"></i>
+                        <span>yashwanthreddy1154@gmail.com</span>
+                    </a>
+                    <a href="tel:+919640044724" class="footer-contact-card" id="footer-phone">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91-9640044724</span>
+                    </a>
+                    <a href="https://linkedin.com/in/yash1154" target="_blank" rel="noopener"
+                        class="footer-contact-card" id="footer-linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>linkedin.com/in/yash1154</span>
+                    </a>
+                    <a href="https://github.com/yashreddy1154" target="_blank" rel="noopener"
+                        class="footer-contact-card" id="footer-github">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/yashreddy1154</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Thank you for visiting my portfolio! 🚀</p>
+                <p class="copyright">&copy; 2025 Pagidipale Yashwanth Reddy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
